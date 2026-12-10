@@ -1,3 +1,5 @@
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://signal-intelligence-engine.vercel.app/)
+
 [SIGNAL.md](https://github.com/user-attachments/files/31554540/SIGNAL.md)
 # SIGNAL
 
